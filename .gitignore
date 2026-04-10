@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Build output
+x64/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+
+# CMake / temp
+out/
